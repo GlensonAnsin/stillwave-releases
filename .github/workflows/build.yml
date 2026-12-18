@@ -14,6 +14,10 @@ on:
         description: "Release notes shown in the update banner (only used if the release does not exist yet)"
         required: false
         default: ""
+      prerelease:
+        description: "Publish as a pre-release. It does not count as the latest version, so installed apps are not offered it. Use it to test a build."
+        type: boolean
+        default: false
       source_ref:
         description: "Branch or tag of the private source to build"
         required: false
@@ -42,14 +46,17 @@ jobs:
         env:
           TAG: ${{ inputs.tag }}
           NOTES: ${{ inputs.notes }}
+          PRERELEASE: ${{ inputs.prerelease }}
         run: |
           ver=$(python3 -c "import json; print(json.load(open('crates/stillwave-app/tauri.conf.json'))['version'])")
           if [ "$TAG" != "v$ver" ]; then
             echo "Tag $TAG does not match the app version v$ver. Change one of them."
             exit 1
           fi
+          flag=""
+          [ "$PRERELEASE" = "true" ] && flag="--prerelease"
           gh release view "$TAG" >/dev/null 2>&1 \
-            || gh release create "$TAG" --title "Stillwave $ver" --notes "$NOTES"
+            || gh release create "$TAG" --title "Stillwave $ver" --notes "$NOTES" $flag
 
   build:
     needs: prepare
