@@ -147,6 +147,7 @@ the evaluation notes.
 
 | Version | Changes |
 |---|---|
+| **1.4.0** | Team and Business licences: Settings shows who the key is licensed to and how many seats. Fixes a double scrollbar in Settings. |
 | **1.3.0** | Hear yourself: listen to your cleaned voice on your headphones. Easier renewal, expiry warnings, and a searchable licences screen. Trial and licence dates are checked against internet time. |
 | **1.2.0** | 7-day free trial, then a licence key keeps noise removal and the phone microphone on. |
 | **1.1.2** | Updates are now published from the public `stillwave-releases` page. |
