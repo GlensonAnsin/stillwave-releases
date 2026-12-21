@@ -11,7 +11,7 @@ Keyboard clatter, fans and traffic stay out of your calls. Your voice stays in.
 [![Platform](https://img.shields.io/badge/Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-0f8f88?style=for-the-badge)](#install)
 [![Latency](https://img.shields.io/badge/latency-~30%20ms-0f8f88?style=for-the-badge)](#install)
 
-[Download](https://github.com/GlensonAnsin/stillwave-releases/releases/latest) · [Install](#install) · [Phone mic](#use-your-phone-as-a-microphone) · [Quality](#quality) · [What's new](#whats-new)
+[Download](https://github.com/GlensonAnsin/stillwave-releases/releases/latest) · [Pricing](#free-trial-and-pricing) · [Install](#install) · [Phone mic](#use-your-phone-as-a-microphone) · [Quality](#quality) · [What's new](#whats-new)
 
 </div>
 
@@ -28,6 +28,20 @@ as a virtual microphone that you select in Zoom, Meet, Discord, Teams, OBS and a
 - **Phone as a microphone and speaker.** Scan a QR code and your phone's mic is cleaned too, and it can play your computer's sound as a wireless headset. No app on the phone.
 - **Updates itself.** Stillwave tells you when a new version is out and installs it with one click.
 - **Lives in the tray.** One click to toggle, switch mic or quit.
+
+## Free trial and pricing
+
+Stillwave is paid software with a **7-day free trial**. The trial starts when you first open the app, includes every
+feature and needs no account or card.
+
+| Plan | Price |
+|---|---|
+| Monthly | $5 a month |
+| Yearly | $39 a year (about $3.25 a month) |
+
+After the trial, noise removal and the phone microphone stay off until you enter a licence key. Subscribe at
+[stillwave.gson.tech](https://stillwave.gson.tech/). Your key is emailed to you; paste it under **Settings** and click
+**Activate**. Questions or problems: [support@gson.tech](mailto:support@gson.tech).
 
 ## Install
 
@@ -132,6 +146,7 @@ the evaluation notes.
 
 | Version | Changes |
 |---|---|
+| **1.2.0** | 7-day free trial, then a licence key keeps noise removal and the phone microphone on. |
 | **1.1.2** | Updates are now published from the public `stillwave-releases` page. |
 | **1.1.1** | Fixes noise removal pausing on some Windows PCs with "the computer cannot keep up". |
 | **1.1.0** | Redesigned window and phone page with a live before/after trace. Windows now switches your default microphone for you while noise removal is on, and restores it when you turn it off or quit. |
