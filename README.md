@@ -146,6 +146,7 @@ the evaluation notes.
 
 | Version | Changes |
 |---|---|
+| **1.3.0** | Hear yourself: listen to your cleaned voice on your headphones. Easier renewal, expiry warnings, and a searchable licences screen. Trial and licence dates are checked against internet time. |
 | **1.2.0** | 7-day free trial, then a licence key keeps noise removal and the phone microphone on. |
 | **1.1.2** | Updates are now published from the public `stillwave-releases` page. |
 | **1.1.1** | Fixes noise removal pausing on some Windows PCs with "the computer cannot keep up". |
