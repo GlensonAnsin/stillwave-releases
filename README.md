@@ -34,11 +34,11 @@ as a virtual microphone that you select in Zoom, Meet, Discord, Teams, OBS and a
 Stillwave is paid software with a **7-day free trial**. The trial starts when you first open the app, includes every
 feature and needs no account or card.
 
-| Plan | For | Price |
-|---|---|---|
-| Personal | one person, up to 2 computers | $5 a month, or $39 a year |
-| Team | 3 to 19 people, one computer each | $35 per seat a year |
-| Business | 20 or more, one computer each | $29 per seat a year |
+| Plan | For | Monthly | Yearly |
+|---|---|---|---|
+| Personal | one person, up to 2 computers | $5 | $39 |
+| Team | 3 to 19 people, one computer each | $4.50 per seat | $35 per seat |
+| Business | 20 or more, one computer each | $3.75 per seat | $29 per seat |
 
 After the trial, noise removal and the phone microphone stay off until you enter a licence key. Subscribe at
 [stillwave.gson.tech](https://stillwave.gson.tech/). Your key is emailed to you; paste it under **Settings** and click
