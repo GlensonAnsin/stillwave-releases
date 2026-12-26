@@ -40,6 +40,8 @@ feature and needs no account or card.
 | Team | 3 to 19 people, one computer each | $4.50 per seat | $35 per seat |
 | Business | 20 or more, one computer each | $3.75 per seat | $29 per seat |
 
+Starting the trial and activating a key need the internet once. To move a licence to another computer, click **Remove licence** on the old one first.
+
 After the trial, noise removal and the phone microphone stay off until you enter a licence key. Subscribe at
 [stillwave.gson.tech](https://stillwave.gson.tech/). Your key is emailed to you; paste it under **Settings** and click
 **Activate**. Questions or problems: [support@gson.tech](mailto:support@gson.tech).
@@ -147,6 +149,7 @@ the evaluation notes.
 
 | Version | Changes |
 |---|---|
+| **1.5.0** | A licence key now works only on the computers it was bought for: activating needs the internet once, then works offline. One free trial per computer. Keys from earlier versions need replacing: email support@gson.tech. |
 | **1.4.0** | Team and Business licences: Settings shows who the key is licensed to and how many seats. Fixes a double scrollbar in Settings. |
 | **1.3.0** | Hear yourself: listen to your cleaned voice on your headphones. Easier renewal, expiry warnings, and a searchable licences screen. Trial and licence dates are checked against internet time. |
 | **1.2.0** | 7-day free trial, then a licence key keeps noise removal and the phone microphone on. |
